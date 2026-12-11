@@ -1,8 +1,9 @@
 <Solution>
-  <Project Path="ATM Simulator 2.0/ATM Simulator 2.0.csproj" Id="492c69a7-8477-4a2e-b6aa-a2d5ec7e4188" />
-  <Project Path="ATM Simulator/ATM Simulator.csproj" Id="1e538550-e555-4d88-bdbf-31f887865325" />
-  <Project Path="Topic_2_Operators/Topic_2_Operators.csproj" />
-  <Project Path="Topic_3_Conditions/Topic_3_Conditions.csproj" Id="dea433d5-df83-411e-a057-daf53ec661dc" />
-  <Project Path="Topic_4_Cycles/Topic_4_Cycles.csproj" Id="54cac075-2e62-4e80-80c4-13b5529fb9dd" />
-  <Project Path="Volleyball Match Calculator/Volleyball Match Calculator.csproj" Id="0f3f4142-51fc-4671-bc7a-7ea5f4c5a191" />
+  <Project Path="D:/c_sharp_repos/dotnet_csharp-learning/ATM Simulator 2.0/ATM Simulator 2.0.csproj" Id="492c69a7-8477-4a2e-b6aa-a2d5ec7e4188" />
+  <Project Path="D:/c_sharp_repos/dotnet_csharp-learning/ATM Simulator/ATM Simulator.csproj" Id="1e538550-e555-4d88-bdbf-31f887865325" />
+  <Project Path="D:/c_sharp_repos/dotnet_csharp-learning/Topic_2_Operators/Topic_2_Operators.csproj" />
+  <Project Path="D:/c_sharp_repos/dotnet_csharp-learning/Topic_3_Conditions/Topic_3_Conditions.csproj" Id="dea433d5-df83-411e-a057-daf53ec661dc" />
+  <Project Path="D:/c_sharp_repos/dotnet_csharp-learning/Topic_4_Cycles/Topic_4_Cycles.csproj" Id="54cac075-2e62-4e80-80c4-13b5529fb9dd" />
+  <Project Path="D:/c_sharp_repos/dotnet_csharp-learning/Topic_5_Methods/Topic_5_Methods.csproj" Id="83a0a297-363b-4b6d-b5ba-a34972d260a8" />
+  <Project Path="D:/c_sharp_repos/dotnet_csharp-learning/Volleyball Match Calculator/Volleyball Match Calculator.csproj" Id="0f3f4142-51fc-4671-bc7a-7ea5f4c5a191" />
 </Solution>
